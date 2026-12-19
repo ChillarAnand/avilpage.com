@@ -19,6 +19,8 @@ A list of Slash Pages on the website.
 - [/contact](/contact.html)
 - [/friends](/friends.html)
 - [/now](/now.html)
+- [/people](/people.html)
+- [/places](/places.html)
 - [/products](/products.html)
 - [/projects](/projects.html)
 - [/quotes](/quotes.html)
